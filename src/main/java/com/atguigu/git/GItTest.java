@@ -18,5 +18,6 @@ public class GItTest {
         System.out.println("v2!");
         System.out.println("hot-fix!");
         System.out.println("master!");
+        System.out.println("hot-fix-ts!");
     }
 }
