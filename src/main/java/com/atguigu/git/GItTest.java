@@ -21,5 +21,6 @@ public class GItTest {
         System.out.println("hot-fix-ts!");
         System.out.println("PUSH!");
         System.out.println("PULL!");
+        System.out.println("PULL56!");
     }
 }
